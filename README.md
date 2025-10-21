@@ -1,0 +1,1 @@
+# airflow-mypy-sanitizer
